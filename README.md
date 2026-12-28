@@ -1,5 +1,5 @@
 # Dynamic Island for Windows
-
+Currently facing a lot of issues, fixing for now.
 A small, always-on-top WPF island for Windows 11. Its per-pixel-transparent window avoids the known WinUI transparent-window outline while preserving native Windows media, file, and clipboard integration.
 
 The application source is licensed under the [MIT License](LICENSE). Self-contained downloads also include the .NET runtime's license and third-party notices; see [third-party notices](THIRD-PARTY-NOTICES.md).
